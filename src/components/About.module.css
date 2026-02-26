@@ -1,0 +1,190 @@
+.about {
+    position: relative;
+}
+
+.inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 64px;
+    align-items: center;
+}
+
+.visual {
+    position: relative;
+    opacity: 0;
+    transform: translateX(-32px);
+    transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.visual.visible {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.visualCard {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 20px;
+    padding: 28px;
+}
+
+.visualGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.featureItem {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 14px;
+    background: #ffffff;
+    border: 1px solid #f1f5f9;
+    border-radius: 14px;
+    transition: all 0.3s ease;
+}
+
+.featureItem:hover {
+    border-color: #fed7aa;
+    box-shadow: 0 4px 16px rgba(249, 115, 22, 0.06);
+    transform: translateY(-2px);
+}
+
+.featureIcon {
+    width: 36px;
+    height: 36px;
+    background: rgba(249, 115, 22, 0.08);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.featureTitle {
+    font-size: 13px;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 3px;
+}
+
+.featureDesc {
+    font-size: 12px;
+    color: #94a3b8;
+    line-height: 1.4;
+}
+
+.floatingBadge {
+    position: absolute;
+    bottom: -16px;
+    right: -16px;
+    width: 88px;
+    height: 88px;
+    background: #f97316;
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+    box-shadow: 0 8px 28px rgba(249, 115, 22, 0.3);
+    animation: float 4s ease-in-out infinite;
+}
+
+.floatingNum {
+    font-size: 20px;
+    font-weight: 900;
+    color: white;
+    line-height: 1;
+}
+
+.floatingLabel {
+    font-size: 10px;
+    font-weight: 700;
+    color: rgba(255, 255, 255, 0.85);
+    text-align: center;
+    line-height: 1.2;
+}
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+.textSide {
+    opacity: 0;
+    transform: translateX(32px);
+    transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1) 0.15s;
+}
+
+.textSide.visible {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.desc {
+    font-size: 15px;
+    color: #64748b;
+    line-height: 1.8;
+}
+
+.statsBar {
+    display: flex;
+    gap: 28px;
+    margin-top: 28px;
+    padding: 20px 24px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    flex-wrap: wrap;
+}
+
+.statBox {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.statVal {
+    font-size: 1.5rem;
+    font-weight: 900;
+    color: #f97316;
+    line-height: 1;
+}
+
+.statLbl {
+    font-size: 12px;
+    color: #94a3b8;
+    font-weight: 500;
+}
+
+@media (max-width: 900px) {
+    .inner {
+        grid-template-columns: 1fr;
+        gap: 48px;
+    }
+
+    .visual,
+    .visual.visible,
+    .textSide,
+    .textSide.visible {
+        transform: translateY(0) !important;
+    }
+
+    .visualGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .floatingBadge {
+        right: 16px;
+        bottom: -8px;
+    }
+}
