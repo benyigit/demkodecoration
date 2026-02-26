@@ -5,7 +5,7 @@ import { categories } from '@/lib/data';
 import styles from './Services.module.css';
 
 /* SVG Icon map */
-const iconMap: Record<string, (color: string) => JSX.Element> = {
+const iconMap: Record<string, (color: string) => React.ReactNode> = {
     paint: (c) => <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke={c} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M19 3H5a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2z" /><path d="M12 9v4" /><path d="M8 13H4a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h4" /><path d="M16 17l4-4" /></svg>,
     layers: (c) => <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke={c} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2" /><polyline points="2 17 12 22 22 17" /><polyline points="2 12 12 17 22 12" /></svg>,
     hammer: (c) => <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke={c} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M15.12 7.88c1.17-1.17 1.17-3.07 0-4.24L13.71 2.24a1 1 0 0 0-1.42 0L9.17 5.36" /><path d="M2 22l10-10" /><path d="M17 11l5 5" /></svg>,
