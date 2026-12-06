@@ -2,7 +2,7 @@
 export const SITE = {
     name: 'OZCA Dekorasyon',
     legalName: 'OZCA DEKORASYON',
-    url: (process.env.NEXT_PUBLIC_SITE_URL || 'https://demkodecoration.com').replace(/\/$/, ''),
+    url: (process.env.NEXT_PUBLIC_SITE_URL || 'https://demkodekorasyon.com').replace(/\/$/, ''),
     phone: '+905372184638',
     phoneDisplay: '0537 218 4638',
     email: 'info@powdekorasyon.com', // TODO: gerçek e-posta ile değiştirin
