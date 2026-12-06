@@ -141,7 +141,7 @@ export default function Gallery() {
                             <div className={styles.imgWrapper}>
                                 <Image
                                     src={item.img}
-                                    alt={item.label}
+                                    alt={`${item.label} - OZCA Dekorasyon Gaziosmanpaşa tadilat çalışması`}
                                     fill
                                     sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                                     style={{ objectFit: 'cover' }}
@@ -180,7 +180,7 @@ export default function Gallery() {
                         <div className={styles.lightboxImgWrap}>
                             <Image
                                 src={galleryItems[lightbox].img}
-                                alt={galleryItems[lightbox].label}
+                                alt={`${galleryItems[lightbox].label} - OZCA Dekorasyon Gaziosmanpaşa tadilat çalışması`}
                                 fill
                                 style={{ objectFit: 'contain' }}
                                 unoptimized

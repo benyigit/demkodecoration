@@ -49,7 +49,7 @@ const contactItems = [
     {
         icon: <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f97316" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" /><circle cx="12" cy="10" r="3" /></svg>,
         label: 'Adres',
-        value: 'İstanbul, Türkiye',
+        value: 'Gaziosmanpaşa, İstanbul (tüm mahallelere hizmet)',
         href: '#',
     },
 ];
@@ -61,7 +61,7 @@ export default function Contact() {
 
     const handleSubmit = (e: React.FormEvent) => {
         e.preventDefault();
-        const msg = `Merhaba! Pow Dekorasyon web sitesinden iletişim formu:\n\nAd: ${form.name}\nTelefon: ${form.phone}\nE-posta: ${form.email}\nHizmet: ${form.service}\nMesaj: ${form.message}`;
+        const msg = `Merhaba! OZCA Dekorasyon web sitesinden iletişim formu:\n\nAd: ${form.name}\nTelefon: ${form.phone}\nE-posta: ${form.email}\nHizmet: ${form.service}\nMesaj: ${form.message}`;
         const waUrl = `https://wa.me/905372184638?text=${encodeURIComponent(msg)}`;
         window.open(waUrl, '_blank');
         setSubmitted(true);

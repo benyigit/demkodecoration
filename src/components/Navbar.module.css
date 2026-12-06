@@ -95,7 +95,7 @@
     border-radius: 10px;
     cursor: pointer;
     text-decoration: none;
-    font-family: 'Outfit', sans-serif;
+    font-family: var(--font-outfit), sans-serif;
     transition: all 0.3s ease;
     white-space: nowrap;
 }

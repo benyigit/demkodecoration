@@ -18,15 +18,15 @@ export default function Hero() {
 
                     {/* Title */}
                     <h1 className={styles.title}>
-                        Evinizi{' '}
+                        Gaziosmanpaşa&apos;da Evinizi{' '}
                         <span className={styles.titleHighlight}>Baştan</span>
                         {' '}Yaratıyoruz
                     </h1>
 
                     {/* Subtitle */}
                     <p className={styles.subtitle}>
-                        Boya badanadan elektrik tesisatına, banyo yenilemeden çatı tamirına kadar
-                        tüm tadilat ihtiyaçlarınız için <strong style={{ color: '#f97316' }}>Pow Dekorasyon</strong> yanınızda.
+                        Boya badana, tesisat, elektrik, parke, mutfak dolabı ve banyo yenilemeden komple ev tadilatına kadar
+                        tüm ihtiyaçlarınız için <strong style={{ color: '#f97316' }}>OZCA Dekorasyon</strong> yanınızda.
                     </p>
 
                     {/* CTA */}

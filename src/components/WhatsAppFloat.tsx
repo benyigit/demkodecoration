@@ -3,7 +3,7 @@
 export default function WhatsAppFloat() {
     return (
         <a
-            href="https://wa.me/905372184638?text=Merhaba!%20Pow%20Dekorasyon'dan%20bilgi%20almak%20istiyorum."
+            href="https://wa.me/905372184638?text=Merhaba!%20OZCA%20Dekorasyon'dan%20bilgi%20almak%20istiyorum."
             target="_blank"
             rel="noopener noreferrer"
             className="whatsapp-float"

@@ -1,7 +1,9 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import Link from 'next/link';
 import { categories } from '@/lib/data';
+import { getServiceById } from '@/lib/seo-content';
 import styles from './Services.module.css';
 
 /* SVG Icon map */
@@ -43,8 +45,9 @@ function CategoryCard({ cat, index }: { cat: typeof categories[0]; index: number
     const renderIcon = iconMap[cat.icon];
 
     return (
-        <div
-            ref={ref}
+        <Link
+            href={`/hizmetler/${getServiceById(cat.id)?.slug}`}
+            ref={ref as unknown as React.Ref<HTMLAnchorElement>}
             className={`${styles.card} ${visible ? styles.cardVisible : ''}`}
             style={{ transitionDelay: `${(index % 3) * 80}ms` }}
             id={`service-${cat.id}`}
@@ -63,7 +66,7 @@ function CategoryCard({ cat, index }: { cat: typeof categories[0]; index: number
                 <span>Detaylar</span>
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg>
             </div>
-        </div>
+        </Link>
     );
 }
 

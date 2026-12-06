@@ -18,6 +18,9 @@
 
 /* Card */
 .card {
+    display: block;
+    text-decoration: none;
+    color: inherit;
     position: relative;
     padding: 28px 24px;
     background: #ffffff;

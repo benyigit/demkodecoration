@@ -33,7 +33,7 @@
     font-weight: 600;
     cursor: pointer;
     transition: all 0.3s ease;
-    font-family: 'Outfit', sans-serif;
+    font-family: var(--font-outfit), sans-serif;
 }
 
 .filterBtn:hover {
@@ -256,7 +256,7 @@
     cursor: pointer;
     font-size: 13px;
     font-weight: 600;
-    font-family: 'Outfit', sans-serif;
+    font-family: var(--font-outfit), sans-serif;
     transition: all 0.2s ease;
 }
 

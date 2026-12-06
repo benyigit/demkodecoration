@@ -95,8 +95,8 @@ export default function About() {
                         </h2>
 
                         <p className={styles.desc}>
-                            <strong style={{ color: '#f97316' }}>Pow Dekorasyon</strong> olarak 15 yılı aşkın deneyimimizle
-                            İstanbul&apos;da binlerce evi ve işyerini yeniliyoruz. Boya badanadan elektrik tesisatına,
+                            <strong style={{ color: '#f97316' }}>OZCA Dekorasyon</strong> olarak 15 yılı aşkın deneyimimizle
+                            Gaziosmanpaşa ve İstanbul&apos;da evleri ve işyerini yeniliyoruz. Boya badanadan elektrik tesisatına,
                             fayans döşemeden çatı tamirine kadar geniş hizmet yelpazemizle tüm tadilat ihtiyaçlarınızı
                             tek adımda çözüyoruz.
                         </p>

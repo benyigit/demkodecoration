@@ -15,11 +15,12 @@ export default function Navbar() {
     }, []);
 
     const navLinks = [
-        { href: '#hizmetler', label: 'Hizmetler' },
-        { href: '#hakkimizda', label: 'Hakkımızda' },
-        { href: '#galeri', label: 'Galeri' },
-        { href: '#referanslar', label: 'Referanslar' },
-        { href: '#iletisim', label: 'İletişim' },
+        { href: '/#hizmetler', label: 'Hizmetler' },
+        { href: '/yeni-evlenenlere-ev-tadilati', label: 'Yeni Evlenenlere' },
+        { href: '/hizmet-bolgeleri', label: 'Hizmet Bölgeleri' },
+        { href: '/#galeri', label: 'Galeri' },
+        { href: '/sss', label: 'SSS' },
+        { href: '/#iletisim', label: 'İletişim' },
     ];
 
     return (
@@ -29,12 +30,12 @@ export default function Navbar() {
                     <div className={styles.navInner}>
                         {/* Logo */}
                         <Link href="/" className={styles.logo}>
-                            <svg width="180" height="56" viewBox="0 0 240 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <svg width="225" height="53" viewBox="0 0 340 80" role="img" aria-label="OZCA Dekorasyon" fill="none" xmlns="http://www.w3.org/2000/svg">
                                 <path d="M20 50 L45 25" stroke={scrolled ? '#64748b' : '#cbd5e1'} strokeWidth="4" strokeLinecap="round" />
                                 <path d="M40 30 L50 20 L60 30 L50 40 Z" stroke="#f97316" strokeWidth="4" />
                                 <path d="M30 20 L55 45" stroke={scrolled ? '#64748b' : '#cbd5e1'} strokeWidth="4" strokeLinecap="round" />
                                 <circle cx="55" cy="45" r="4" fill="#f97316" />
-                                <text x="80" y="52" fontFamily="Outfit, sans-serif" fontSize="38" fontWeight="300" fill={scrolled ? '#0f172a' : '#ffffff'}>dem<tspan fontWeight="900" fill="#f97316">ko</tspan></text>
+                                <text x="80" y="52" style={{ fontFamily: "var(--font-outfit), sans-serif" }} fontSize="38" fontWeight="300" fill={scrolled ? '#0f172a' : '#ffffff'}>ozc<tspan fontWeight="900" fill="#f97316">a</tspan><tspan fontSize="14" fontWeight="600" letterSpacing="3" dx="6">DEKORASYON</tspan></text>
                             </svg>
                         </Link>
 

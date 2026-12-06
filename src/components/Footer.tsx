@@ -1,5 +1,7 @@
 import styles from './Footer.module.css';
 import { categories } from '@/lib/data';
+import { getServiceById } from '@/lib/seo-content';
+import Link from 'next/link';
 
 export default function Footer() {
     const year = new Date().getFullYear();
@@ -10,17 +12,17 @@ export default function Footer() {
                 <div className={styles.grid}>
                     {/* Brand */}
                     <div className={styles.brandCol}>
-                        <svg width="160" height="48" viewBox="0 0 240 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <svg width="200" height="47" viewBox="0 0 340 80" role="img" aria-label="OZCA Dekorasyon" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <path d="M20 50 L45 25" stroke="#94a3b8" strokeWidth="4" strokeLinecap="round" />
                             <path d="M40 30 L50 20 L60 30 L50 40 Z" stroke="#f97316" strokeWidth="4" />
                             <path d="M30 20 L55 45" stroke="#94a3b8" strokeWidth="4" strokeLinecap="round" />
                             <circle cx="55" cy="45" r="4" fill="#f97316" />
-                            <text x="80" y="52" fontFamily="Outfit, sans-serif" fontSize="38" fontWeight="300" fill="#334155">dem<tspan fontWeight="900" fill="#f97316">ko</tspan></text>
+                            <text x="80" y="52" style={{ fontFamily: "var(--font-outfit), sans-serif" }} fontSize="38" fontWeight="300" fill="#334155">ozc<tspan fontWeight="900" fill="#f97316">a</tspan><tspan fontSize="14" fontWeight="600" letterSpacing="3" dx="6">DEKORASYON</tspan></text>
                         </svg>
 
                         <p className={styles.brandDesc}>
-                            15 yılı aşkın deneyimimizle İstanbul&apos;da profesyonel tadilat ve tesisat
-                            hizmetleri sunuyoruz.
+                            Gaziosmanpaşa ve çevresinde tadilat, tesisat, boya badana, parke,
+                            mutfak dolabı ve komple ev yenileme hizmetleri. Yeni evlenenlere özel paketler.
                         </p>
                     </div>
 
@@ -30,7 +32,7 @@ export default function Footer() {
                         <ul className={styles.linkList}>
                             {categories.slice(0, 7).map(cat => (
                                 <li key={cat.id}>
-                                    <a href={`#service-${cat.id}`} className={styles.link}>{cat.name}</a>
+                                    <Link href={`/hizmetler/${getServiceById(cat.id)?.slug}`} className={styles.link}>{cat.name}</Link>
                                 </li>
                             ))}
                         </ul>
@@ -41,7 +43,7 @@ export default function Footer() {
                         <ul className={styles.linkList}>
                             {categories.slice(7).map(cat => (
                                 <li key={cat.id}>
-                                    <a href={`#service-${cat.id}`} className={styles.link}>{cat.name}</a>
+                                    <Link href={`/hizmetler/${getServiceById(cat.id)?.slug}`} className={styles.link}>{cat.name}</Link>
                                 </li>
                             ))}
                         </ul>
@@ -61,7 +63,7 @@ export default function Footer() {
                             </a>
                             <a href="#" className={styles.contactItem}>
                                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#f97316" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" /><circle cx="12" cy="10" r="3" /></svg>
-                                <span>İstanbul, Türkiye</span>
+                                <span>Gaziosmanpaşa, İstanbul</span>
                             </a>
                         </div>
                     </div>
@@ -70,7 +72,7 @@ export default function Footer() {
                 <div className={styles.divider} />
 
                 <div className={styles.bottom}>
-                    <p className={styles.copyright}>© {year} Pow Dekorasyon. Tüm hakları saklıdır.</p>
+                    <p className={styles.copyright}>© {year} OZCA Dekorasyon. Tüm hakları saklıdır.</p>
                     <p className={styles.credits}>Kaliteli Hizmet · Güvenilir İşçilik · Zamanında Teslimat</p>
                 </div>
             </div>
