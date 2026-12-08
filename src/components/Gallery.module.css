@@ -1,278 +1,138 @@
-.gallery {
-    position: relative;
-    background: #f8fafc;
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 32px;
 }
 
-.head {
-    margin-bottom: 40px;
-    opacity: 0;
-    transform: translateY(24px);
-    transition: all 0.7s ease;
-}
-
-.headVisible {
-    opacity: 1;
-    transform: translateY(0);
-}
-
-/* Filter */
-.filterRow {
-    display: flex;
-    gap: 8px;
-    flex-wrap: wrap;
-    margin-bottom: 32px;
-}
-
-.filterBtn {
-    padding: 8px 18px;
-    border-radius: 10px;
-    border: 1.5px solid #e2e8f0;
-    background: #ffffff;
-    color: #64748b;
-    font-size: 13px;
-    font-weight: 600;
-    cursor: pointer;
-    transition: all 0.3s ease;
-    font-family: var(--font-outfit), sans-serif;
-}
-
-.filterBtn:hover {
-    border-color: #f97316;
-    color: #f97316;
-}
-
-.filterActive {
-    background: #f97316 !important;
-    border-color: #f97316 !important;
-    color: #fff !important;
-}
-
-/* Grid */
 .grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-    gap: 16px;
-    margin-bottom: 48px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
 }
 
-.gridItem {
-    position: relative;
-    border-radius: 16px;
-    overflow: hidden;
-    cursor: pointer;
-    aspect-ratio: 4/3;
-    border: 1px solid #e2e8f0;
-    transition: all 0.3s ease;
-    background: #e2e8f0;
+.card {
+  position: relative;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  cursor: pointer;
+  padding: 0;
+  text-align: left;
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
 }
 
-.gridItem:hover {
-    transform: scale(1.02);
-    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--gold);
 }
 
-.imgWrapper {
-    position: absolute;
-    inset: 0;
-    transition: transform 0.5s ease;
+.imgWrap {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: var(--surface-warm);
 }
 
-.gridItem:hover .imgWrapper {
-    transform: scale(1.06);
+.img {
+  object-fit: cover;
+  transition: transform 0.4s ease;
 }
 
-.itemOverlay {
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    right: 0;
-    padding: 32px 16px 16px;
-    background: linear-gradient(to top, rgba(0, 0, 0, 0.7) 0%, transparent 100%);
-    z-index: 2;
+.card:hover .img {
+  transform: scale(1.04);
 }
 
-.itemLabel {
-    font-size: 14px;
-    font-weight: 700;
-    color: #ffffff;
+.meta {
+  padding: 16px 18px;
 }
 
-.itemTag {
-    font-size: 11px;
-    color: #fb923c;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 1px;
+.cat {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gold-dark);
+  margin-bottom: 4px;
 }
 
-.itemHoverOverlay {
-    position: absolute;
-    inset: 0;
-    background: rgba(249, 115, 22, 0.08);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    opacity: 0;
-    transition: opacity 0.3s ease;
-    z-index: 3;
+.title {
+  font-family: var(--font-heading), sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--ink);
 }
 
-.gridItem:hover .itemHoverOverlay {
-    opacity: 1;
+.sub {
+  font-size: 13.5px;
+  color: var(--ink-muted);
+  margin-top: 4px;
 }
 
-.zoomIcon {
-    font-size: 28px;
-    background: rgba(255, 255, 255, 0.95);
-    padding: 12px;
-    border-radius: 14px;
-    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
-}
-
-/* CTA Banner */
-.ctaBanner {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 24px;
-    padding: 36px 40px;
-    background: #ffffff;
-    border: 1px solid #e2e8f0;
-    border-radius: 20px;
-    flex-wrap: wrap;
-}
-
-.ctaBannerText h3 {
-    font-size: 1.3rem;
-    font-weight: 800;
-    color: #0f172a;
-    margin-bottom: 6px;
-}
-
-.ctaBannerText p {
-    font-size: 14px;
-    color: #64748b;
-}
-
-/* Lightbox */
 .lightbox {
-    position: fixed;
-    inset: 0;
-    background: rgba(0, 0, 0, 0.85);
-    z-index: 9999;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 20px;
-    backdrop-filter: blur(8px);
-    animation: fadeIn 0.2s ease;
-}
-
-@keyframes fadeIn {
-    from {
-        opacity: 0;
-    }
-
-    to {
-        opacity: 1;
-    }
-}
-
-.lightboxClose {
-    position: absolute;
-    top: 20px;
-    right: 24px;
-    background: rgba(255, 255, 255, 0.1);
-    border: 1px solid rgba(255, 255, 255, 0.2);
-    color: #ffffff;
-    width: 44px;
-    height: 44px;
-    border-radius: 12px;
-    font-size: 18px;
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    transition: all 0.2s ease;
-    z-index: 10;
-}
-
-.lightboxClose:hover {
-    background: rgba(255, 255, 255, 0.2);
+  position: fixed;
+  inset: 0;
+  z-index: 120;
+  background: rgba(27, 26, 24, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
 }
 
 .lightboxInner {
-    max-width: 900px;
-    width: 100%;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 20px;
+  max-width: 920px;
+  width: 100%;
+  background: var(--surface);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  position: relative;
+}
+
+.closeBtn {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  z-index: 2;
+  width: 38px;
+  height: 38px;
+  border-radius: 8px;
+  border: none;
+  background: rgba(27, 26, 24, 0.85);
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
 }
 
 .lightboxImgWrap {
-    position: relative;
-    width: 100%;
-    aspect-ratio: 16/10;
-    border-radius: 16px;
-    overflow: hidden;
+  position: relative;
+  aspect-ratio: 16 / 10;
+  background: #111;
 }
 
-.lightboxCaption {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    font-size: 15px;
-    font-weight: 600;
-    color: #ffffff;
+.lightboxFoot {
+  padding: 16px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
 }
 
-.lightboxTag {
-    background: rgba(249, 115, 22, 0.2);
-    color: #fb923c;
-    padding: 4px 12px;
-    border-radius: 8px;
-    font-size: 12px;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-}
-
-.lightboxNav {
-    display: flex;
-    align-items: center;
-    gap: 24px;
-    color: #94a3b8;
-    font-size: 14px;
-    font-weight: 600;
-}
-
-.lightboxBtn {
-    background: rgba(255, 255, 255, 0.08);
-    border: 1px solid rgba(255, 255, 255, 0.15);
-    color: #ffffff;
-    padding: 8px 20px;
-    border-radius: 10px;
-    cursor: pointer;
-    font-size: 13px;
-    font-weight: 600;
-    font-family: var(--font-outfit), sans-serif;
-    transition: all 0.2s ease;
-}
-
-.lightboxBtn:hover {
-    background: rgba(249, 115, 22, 0.2);
-    color: #fb923c;
+@media (max-width: 960px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 @media (max-width: 640px) {
-    .grid {
-        grid-template-columns: 1fr;
-    }
-
-    .ctaBanner {
-        flex-direction: column;
-        text-align: center;
-        padding: 28px 20px;
-    }
+  .grid {
+    grid-template-columns: 1fr;
+  }
 }

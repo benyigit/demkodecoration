@@ -9,16 +9,16 @@ export const abs = (path: string) => `${SITE.url}${path}`;
 export function businessSchema() {
     return {
         '@context': 'https://schema.org',
-        '@type': ['HomeAndConstructionBusiness', 'LocalBusiness'],
+        '@type': ['HomeAndConstructionBusiness', 'HardwareStore', 'LocalBusiness'],
         '@id': BUSINESS_ID,
         name: SITE.name,
         legalName: SITE.legalName,
-        alternateName: ['OZCA DEKORASYON', 'Ozca Dekorasyon Gaziosmanpaşa', 'Ozca Tadilat'],
+        alternateName: SITE.alternateNames,
         description:
-            'OZCA Dekorasyon, İstanbul Gaziosmanpaşa merkezli tadilat, tesisat, boya badana, alçı, parke, mutfak dolabı, kapı, elektrik ve komple ev yenileme ustasıdır. Yeni evlenenlere uygun anahtar teslim paketler sunar.',
+            'OZC (OZCA) Dekorasyon, İstanbul Gaziosmanpaşa merkezli tadilat, tesisat, boya badana, alçı, parke, mutfak dolabı, kapı, elektrik, komple ev yenileme ve nalbur/yapı malzemeleri uzmanıdır. Yeni evlenenlere uygun anahtar teslim paketler sunar.',
         url: SITE.url,
         logo: abs('/logo.png'),
-        image: abs('/opengraph-image'),
+        image: [abs('/opengraph-image'), abs('/images/hero-living.jpg')],
         telephone: SITE.phone,
         email: SITE.email,
         priceRange: '₺₺',
@@ -51,21 +51,36 @@ export function businessSchema() {
         },
         hasOfferCatalog: {
             '@type': 'OfferCatalog',
-            name: 'Tadilat ve Dekorasyon Hizmetleri',
-            itemListElement: categories.map((c) => {
-                const sc = serviceContent.find((s) => s.id === c.id);
-                return {
+            name: 'Tadilat, Dekorasyon ve Nalbur Hizmetleri',
+            itemListElement: [
+                {
                     '@type': 'Offer',
                     itemOffered: {
                         '@type': 'Service',
-                        name: sc ? sc.h1 : c.name,
-                        description: c.description,
-                        url: sc ? abs(`/hizmetler/${sc.slug}`) : SITE.url,
+                        name: 'Gaziosmanpaşa Nalbur ve Yapı Malzemeleri',
+                        description: 'Boya, hırdavat, tesisat, elektrik ve tadilat yapı malzemeleri tedariği ve usta desteği.',
+                        url: abs('/gaziosmanpasa-nalbur'),
                     },
-                };
-            }),
+                },
+                ...categories.map((c) => {
+                    const sc = serviceContent.find((s) => s.id === c.id);
+                    return {
+                        '@type': 'Offer',
+                        itemOffered: {
+                            '@type': 'Service',
+                            name: sc ? sc.h1 : c.name,
+                            description: c.description,
+                            url: sc ? abs(`/hizmetler/${sc.slug}`) : SITE.url,
+                        },
+                    };
+                }),
+            ],
         },
-        knowsAbout: ['Tadilat', 'Boya badana', 'Tesisat', 'Elektrik tesisatı', 'Parke', 'Mutfak dolabı', 'Banyo yenileme', 'Dekorasyon'],
+        knowsAbout: [
+            'Tadilat', 'Ev yenileme', 'Boya badana', 'Su tesisatı', 'Elektrik tesisatı',
+            'Laminat parke', 'Mutfak dolabı', 'Marangoz', 'Banyo yenileme', 'Fayans',
+            'Dekorasyon', 'Nalbur', 'Hırdavat', 'Yapı malzemeleri', 'Amerikan kapı', 'Lake kapı',
+        ],
         ...(SITE.sameAs.length ? { sameAs: SITE.sameAs } : {}),
     };
 }
@@ -77,6 +92,7 @@ export function websiteSchema() {
         '@id': `${SITE.url}/#website`,
         url: SITE.url,
         name: SITE.name,
+        alternateName: SITE.alternateNames,
         inLanguage: 'tr-TR',
         publisher: { '@id': BUSINESS_ID },
     };
@@ -117,6 +133,20 @@ export function serviceSchema(name: string, description: string, path: string) {
         serviceType: name,
         provider: { '@id': BUSINESS_ID },
         areaServed: { '@type': 'AdministrativeArea', name: `${SITE.district}, ${SITE.city}` },
+    };
+}
+
+export function articleSchema(headline: string, description: string, path: string) {
+    return {
+        '@context': 'https://schema.org',
+        '@type': 'Article',
+        headline,
+        description,
+        url: abs(path),
+        inLanguage: 'tr-TR',
+        author: { '@id': BUSINESS_ID },
+        publisher: { '@id': BUSINESS_ID },
+        mainEntityOfPage: abs(path),
     };
 }
 

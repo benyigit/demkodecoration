@@ -1,19 +1,20 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Outfit } from "next/font/google";
+import { Inter, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import WhatsAppFloat from "@/components/WhatsAppFloat";
+import MobileStickyBar from "@/components/MobileStickyBar";
 import JsonLd from "@/components/JsonLd";
 import { SITE } from "@/lib/site";
 import { businessSchema, websiteSchema } from "@/lib/schema";
 
 const inter = Inter({ subsets: ["latin", "latin-ext"], display: "swap", variable: "--font-inter" });
-const outfit = Outfit({ subsets: ["latin", "latin-ext"], display: "swap", variable: "--font-outfit" });
+const heading = Plus_Jakarta_Sans({ subsets: ["latin", "latin-ext"], display: "swap", variable: "--font-heading" });
 
-const TITLE = "OZCA Dekorasyon | Gaziosmanpaşa Tadilat, Tesisat, Boya Badana & Dekorasyon";
+const TITLE = "OZC Dekorasyon (OZCA) | Gaziosmanpaşa Tadilat, Tesisat, Boya & Nalbur";
 const DESCRIPTION =
-  "OZCA Dekorasyon: Gaziosmanpaşa tadilat, boya badana, tesisat, elektrik, parke, mutfak dolabı, kapı ve komple ev yenileme. Yeni evlenenlere özel anahtar teslim paketler. Ücretsiz keşif: 0537 218 4638.";
+  "OZC (OZCA) Dekorasyon: Gaziosmanpaşa tadilat, boya badana, su ve elektrik tesisatı, parke, mutfak dolabı, kapı, banyo yenileme ve nalbur yapı malzemeleri. Yeni evlenenlere özel anahtar teslim paketler. Ücretsiz keşif: 0537 218 4638.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
@@ -21,9 +22,11 @@ export const metadata: Metadata = {
   description: DESCRIPTION,
   applicationName: SITE.name,
   keywords: [
-    "ozca dekorasyon", "OZCA DEKORASYON", "dekorasyon gaziosmanpaşa", "gaziosmanpaşa tadilat", "gaziosmanpaşa boya badana",
-    "gaziosmanpaşa tesisatçı", "gaziosmanpaşa elektrikçi", "gaziosmanpaşa parke", "gaziosmanpaşa mutfak dolabı",
-    "gaziosmanpaşa ev yenileme", "yeni evlenenlere tadilat", "tadilat ustası gaziosmanpaşa", "komple ev tadilat istanbul",
+    "ozc dekorasyon", "ozca dekorasyon", "OZCA DEKORASYON", "dekorasyon gaziosmanpaşa",
+    "gaziosmanpaşa tadilat", "gaziosmanpaşa nalbur", "gaziosmanpaşa hırdavat", "yapı malzemeleri gaziosmanpaşa",
+    "gaziosmanpaşa boya badana", "gaziosmanpaşa tesisatçı", "gaziosmanpaşa elektrikçi",
+    "gaziosmanpaşa parke", "gaziosmanpaşa mutfak dolabı", "gaziosmanpaşa banyo yenileme",
+    "gaziosmanpaşa ev yenileme", "yeni evlenenlere tadilat", "anahtar teslim ev tadilatı gaziosmanpaşa",
   ],
   authors: [{ name: SITE.name }],
   creator: SITE.name,
@@ -45,14 +48,19 @@ export const metadata: Metadata = {
     follow: true,
     googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 },
   },
-  other: { "geo.region": "TR-34", "geo.placename": "Gaziosmanpaşa, İstanbul", "geo.position": `${SITE.geo.lat};${SITE.geo.lng}`, ICBM: `${SITE.geo.lat}, ${SITE.geo.lng}` },
+  other: {
+    "geo.region": "TR-34",
+    "geo.placename": "Gaziosmanpaşa, İstanbul",
+    "geo.position": `${SITE.geo.lat};${SITE.geo.lng}`,
+    ICBM: `${SITE.geo.lat}, ${SITE.geo.lng}`,
+  },
   // Google Search Console doğrulaması için: verification: { google: "KODUNUZ" },
 };
 
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  themeColor: "#f97316",
+  themeColor: "#1b1a18",
 };
 
 export default function RootLayout({
@@ -61,13 +69,14 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="tr" className={`${inter.variable} ${outfit.variable}`} suppressHydrationWarning>
+    <html lang="tr" className={`${inter.variable} ${heading.variable}`} suppressHydrationWarning>
       <body>
         <JsonLd data={[businessSchema(), websiteSchema()]} />
         <Navbar />
         <main>{children}</main>
         <Footer />
         <WhatsAppFloat />
+        <MobileStickyBar />
       </body>
     </html>
   );

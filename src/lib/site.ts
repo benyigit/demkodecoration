@@ -1,23 +1,27 @@
 // Tek noktadan site bilgileri. Domain değişirse sadece NEXT_PUBLIC_SITE_URL ortam değişkenini güncelleyin.
 export const SITE = {
-    name: 'OZCA Dekorasyon',
-    legalName: 'OZCA DEKORASYON',
+    name: 'OZC Dekorasyon',
+    alternateNames: ['OZCA Dekorasyon', 'OZCA DEKORASYON', 'OZC DEKORASYON', 'OZC Nalbur & Tadilat', 'Ozca Dekorasyon Gaziosmanpaşa'],
+    legalName: 'OZC DEKORASYON',
     url: (process.env.NEXT_PUBLIC_SITE_URL || 'https://demkodekorasyon.com').replace(/\/$/, ''),
     phone: '+905372184638',
     phoneDisplay: '0537 218 4638',
-    email: 'info@powdekorasyon.com', // TODO: gerçek e-posta ile değiştirin
+    email: 'info@demkodekorasyon.com',
     district: 'Gaziosmanpaşa',
     city: 'İstanbul',
     postalCode: '34245',
     geo: { lat: 41.0645, lng: 28.9122 },
     // Google İşletme Profili, Instagram vb. gerçek profil linklerini ekleyin (schema sameAs).
     sameAs: [] as string[],
-    tagline: 'Gaziosmanpaşa Tadilat, Tesisat, Boya Badana ve Dekorasyon Ustası',
+    tagline: 'Gaziosmanpaşa Tadilat, Tesisat, Boya Badana, Dekorasyon ve Nalbur',
 };
 
 export const WHATSAPP_URL = `https://wa.me/${SITE.phone.replace('+', '')}`;
 
-// Gaziosmanpaşa mahalleleri (yerel SEO sayfaları için)
+export const whatsappLink = (text: string) =>
+    `${WHATSAPP_URL}?text=${encodeURIComponent(text)}`;
+
+// Gaziosmanpaşa mahalleleri
 export const NEIGHBORHOODS = [
     { slug: 'karadeniz', name: 'Karadeniz' },
     { slug: 'karayollari', name: 'Karayolları' },

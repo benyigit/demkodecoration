@@ -2,14 +2,14 @@ import type { MetadataRoute } from 'next';
 
 export default function manifest(): MetadataRoute.Manifest {
     return {
-        name: 'OZCA Dekorasyon – Gaziosmanpaşa Tadilat',
-        short_name: 'OZCA Dekorasyon',
-        description: 'Gaziosmanpaşa tadilat, tesisat, boya badana ve dekorasyon.',
+        name: 'OZC Dekorasyon – Gaziosmanpaşa Tadilat & Nalbur',
+        short_name: 'OZC Dekorasyon',
+        description: 'Gaziosmanpaşa tadilat, tesisat, boya badana, dekorasyon ve nalbur.',
         start_url: '/',
         display: 'standalone',
-        background_color: '#ffffff',
-        theme_color: '#f97316',
+        background_color: '#faf8f5',
+        theme_color: '#1b1a18',
         lang: 'tr',
-        icons: [{ src: '/logo.png', sizes: 'any', type: 'image/png' }],
+        icons: [{ src: '/icon.png', sizes: '512x512', type: 'image/png' }],
     };
 }
