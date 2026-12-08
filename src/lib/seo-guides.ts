@@ -330,6 +330,160 @@ export const seoGuides: SeoGuide[] = [
         ],
         relatedServiceIds: ['boya-badana', 'banyo-mutfak', 'su-tesisati', 'laminant-parke'],
     },
+
+    {
+        slug: 'armut-usta-yerine-direkt-tadilat-ustasi',
+        category: 'Fiyat & Planlama',
+        h1: 'Uygulama Üzerinden (Armut vb.) Usta Bulmak mı, Direkt Usta Çağırmak mı?',
+        metaTitle: 'Direkt Tadilat & Tesisat Ustası vs Uygulamalar (Armut Usta) | İstanbul – OZC',
+        metaDescription: 'Armut veya benzeri uygulamalardan usta aramak yerine İstanbul\'da direkt, komisyonsuz, ücretsiz keşifli tadilat ve tesisat ustasıyla çalışmanın avantajları.',
+        keywords: ['armut usta', 'komisyonsuz tadilat ustası', 'direkt boyacı ustası istanbul', 'direkt tesisatçı istanbul', 'aracısız ev tadilatı', 'ozc dekorasyon', 'özcan dekorasyon'],
+        summary: 'Tadilat ve tesisat işi ararken birçok kişi Armut gibi aracı uygulamalara bakar; ancak aracı platformlarda teklif başına komisyon maliyeti çoğu zaman dolaylı olarak fiyata yansır ve her iş için farklı ustayla uğraşmak gerekir. OZC (OZCA) Dekorasyon ile aracısız, komisyonsuz, doğrudan işi yapacak ustayla görüşüp ücretsiz keşif alabilirsiniz.',
+        sections: [
+            {
+                heading: 'Aracısız Direkt Ekiple Çalışmanın 5 Net Avantajı',
+                body: 'Doğrudan işi yapacak yerel tadilat ve dekorasyon ustasıyla görüşmek hem bütçe hem de iş takibi açısından fark yaratır:',
+                bullets: [
+                    'Aracı platform komisyonu yok: Teklif doğrudan malzeme ve usta emeğine göre verilir.',
+                    'Tek muhatap: Boya, tesisat, elektrik, fayans ve marangoz için ayrı ayrı 5 farklı ilan açmanıza gerek kalmaz.',
+                    'Aynı gün WhatsApp ön fiyat: Odanın fotoğrafını gönderip dakikalar içinde ortalama bütçe öğrenebilirsiniz.',
+                    'Yerel sabit adres: Gaziosmanpaşa Baharlı Yol Sk. merkezli ekibimize iş bitiminden sonra da her zaman ulaşabilirsiniz.',
+                    'Ücretsiz yerinde keşif: Sürpriz ekstra masraf çıkmadan yazılı teklif sunulur.',
+                ],
+            },
+        ],
+        faqs: [
+            { q: 'Uygulamadan bulduğum usta ile direkt usta arasında fiyat farkı olur mu?', a: 'Direkt çalışan yerel ekiplerde aracı teklif ücreti olmadığı ve tüm iş kalemleri tek pakette toplandığı için genellikle daha ekonomik ve kontrollü bir fiyat çıkar.' },
+            { q: 'İstanbul\'un hangi ilçelerine direkt keşfe geliyorsunuz?', a: 'Gaziosmanpaşa merkezli olarak Bayrampaşa, Eyüpsultan, Sultangazi, Şişli, Beşiktaş, Sarıyer, Fatih, Taksim/Beyoğlu, Bakırköy, Başakşehir, Beylikdüzü, Esenler, Esenyurt, Güngören, Zeytinburnu, Arnavutköy ve Silivri\'ye hizmet veriyoruz.' },
+        ],
+        relatedServiceIds: ['boya-badana', 'su-tesisati', 'banyo-mutfak', 'elektrik-tesisati'],
+    },
+    {
+        slug: 'istanbul-su-tesisati-kacak-tespiti-fiyatlari',
+        category: 'Acil Usta',
+        h1: 'İstanbul Su Tesisatı, Su Kaçağı Tespiti, Tıkanıklık ve Tamir Rehberi',
+        metaTitle: 'İstanbul Su Tesisatçısı | Su Kaçağı, Temiz-Pis Su, Batarya Tamiri – OZC',
+        metaDescription: 'İstanbul Avrupa Yakası acil su tesisatçısı: su kaçağı tespiti ve tamiri, PPRC temiz su, PVC pimaş pis su, klozet, batarya, kombi ve petek tesisatı. 0537 218 4638.',
+        keywords: ['su tesisatı istanbul', 'su tesisatçısı', 'su kaçağı tespiti', 'pimaş tamiri', 'klozet tamiri', 'batarya montajı', 'temiz su pis su tesisatı'],
+        summary: 'Evlerde alt komşuya su sızması, duvar kabarması, düşük su basıncı ve yüksek su faturası genellikle gizli bir tesisat kaçağına işaret eder. OZC (OZCA) Dekorasyon, İstanbul Avrupa Yakası genelinde temiz su (PPRC), pis su (PVC) hat yenileme, kaçak tamiri ve armatür montajı yapar.',
+        sections: [
+            {
+                heading: 'Tüm Su Tesisatı Hizmetlerimiz',
+                body: 'Acil arızalardan komple banyo-mutfak tesisatı yenilemeye kadar tek ekipten çözüm:',
+                bullets: [
+                    'Temiz su (PPRC) boru hattı döşeme ve paslı galvaniz boru değişimi',
+                    'Pis su (PVC / pimaş) gider hattı yenileme ve eğim düzeltme',
+                    'Duvar içi ve zemin altı su kaçağı tespiti ve noktasal tamir',
+                    'Klozet, gömme rezervuar, lavabo, batarya, taharet musluğu ve sifon montajı',
+                    'Çamaşır/bulaşık makinesi, şofben ve kombi radyatör bağlantıları',
+                ],
+            },
+        ],
+        faqs: [
+            { q: 'Su kaçağı olduğunu nasıl anlarım?', a: 'Tüm musluklar kapalıyken su sayacı dönüyorsa, tavanda/duvarda sararma veya kabarma varsa temiz ya da pis su hattında kaçak vardır.' },
+        ],
+        relatedServiceIds: ['su-tesisati', 'banyo-mutfak', 'dusakabin'],
+    },
+    {
+        slug: 'istanbul-anahtar-teslim-ev-yenileme-ozcan-dekorasyon',
+        category: 'Fiyat & Planlama',
+        h1: 'Harun Özcan – OZC (OZCA / Özcan) Dekorasyon ile İstanbul Komple Ev Yenileme',
+        metaTitle: 'Harun Özcan | OZC / OZCA (Özcan) Dekorasyon – İstanbul Tadilat & Dekorasyon',
+        metaDescription: 'Harun Özcan yönetimindeki OZC / OZCA (Özcan) Dekorasyon ile Gaziosmanpaşa ve İstanbul Avrupa Yakası\'nda anahtar teslim ev tadilatı, boya, tesisat, parke ve marangoz.',
+        keywords: ['harun özcan', 'özcan dekorasyon', 'ozca dekorasyon', 'ozc dekorasyon', 'dekorasyon istanbul', 'istanbul ev yenileme ustası', 'anahtar teslim tadilat'],
+        summary: 'Harun Özcan liderliğindeki OZC / OZCA (Özcan) Dekorasyon, Gaziosmanpaşa merkezli olarak İstanbul Avrupa Yakası\'nın 20 ilçesinde boya badana, su ve elektrik tesisatı, banyo-mutfak yenileme, laminat parke, kapı, marangoz ve nalbur malzeme tedariğini tek elden sunar.',
+        sections: [
+            {
+                heading: 'Neden Tek Elden Anahtar Teslim Dekorasyon?',
+                body: 'Evinizi yenilerken usta takibiyle stres yaşamamanız için tüm aşamaları baştan planlıyoruz:',
+                bullets: [
+                    'Doğrudan Harun Özcan ve ekibiyle birebir iletişim, şeffaf süreç',
+                    'Yeni evlenenlere ve taşınacak ailelere bütçeye özel paket planlama',
+                    'Malzeme dahil veya sadece işçilik esnek seçenekler',
+                    'Söz verilen günde temiz, oturmaya hazır anahtar teslim',
+                ],
+            },
+        ],
+        faqs: [
+            { q: 'OZC Dekorasyon, OZCA Dekorasyon ve Özcan Dekorasyon aynı firma mı?', a: 'Evet. Gaziosmanpaşa Baharlı Yol Sk. merkezli olarak 0537 218 4638 numarasından doğrudan Harun Özcan ve ekibine ulaşırsınız.' },
+        ],
+        relatedServiceIds: ['boya-badana', 'banyo-mutfak', 'mutfak-dolabi', 'laminant-parke'],
+    },
+    {
+        slug: 'istanbul-banyo-fayans-seramik-doseme-ustasi',
+        category: 'Fiyat & Planlama',
+        h1: 'İstanbul Fayans ve Seramik Döşeme Ustası: Banyo, Mutfak, Balkon ve Zemin',
+        metaTitle: 'İstanbul Fayans & Seramik Ustası | Banyo, Mutfak, Balkon – OZC Dekorasyon',
+        metaDescription: 'İstanbul Avrupa Yakası fayans ve seramik döşeme ustası: 60x120 büyük ebat seramik, mutfak tezgah arası fayans, banyo su yalıtımı, kalekim ve derz.',
+        keywords: ['fayans ustası istanbul', 'seramik döşeme fiyatları', 'banyo fayans döşeme', 'mutfak tezgah arası fayans', 'balkon seramik döşeme'],
+        summary: 'Düzgün terazi, doğru eğim ve çift kat su yalıtımı olmadan döşenen seramik kısa sürede kabarır ve alt kata su sızdırır. OZC Dekorasyon olarak 60x120 büyük ebat porselen seramikten mutfak tezgah arası fayansa kadar terazi garantili döşeme yapıyoruz.',
+        sections: [
+            {
+                heading: 'Fayans ve Seramik Uygulamalarımız',
+                body: 'Kırım, moloz taşıma, yalıtım ve derz dahil eksiksiz hizmet:',
+                bullets: [
+                    'Banyo duvar ve zemin seramik döşeme (su yalıtımı dahil)',
+                    'Mutfak tezgah arası seramik ve zemin fayansı',
+                    'Antre, koridor, balkon ve teras kaymaz seramik döşeme',
+                    'Eski derz temizleme ve küf önleyici silikonlu derz yenileme',
+                ],
+            },
+        ],
+        faqs: [
+            { q: 'Büyük ebat (60x120) seramik döşemede neye dikkat edilmeli?', a: 'Çift taraflı yapıştırıcı (kalekim) sürülmesi ve seviye tespit klipsi kullanılması şarttır; aksi halde köşelerde diş kalır ve boşluk oluşur.' },
+        ],
+        relatedServiceIds: ['banyo-mutfak', 'dusakabin', 'su-tesisati'],
+    },
+    {
+        slug: 'istanbul-alcipan-asma-tavan-gizli-led-fiyatlari',
+        category: 'Fiyat & Planlama',
+        h1: 'Alçıpan, Asma Tavan, Gizli LED Işık Bandı ve Kartonpiyer Rehberi',
+        metaTitle: 'İstanbul Alçıpan, Asma Tavan & Gizli LED Fiyatları | OZC Dekorasyon',
+        metaDescription: 'Alçıpan bölme duvar, gizli LED havuz tavan, spot aydınlatma, TV ünitesi nişi, saten alçı ve kartonpiyer uygulamaları. Ücretsiz keşif: 0537 218 4638.',
+        keywords: ['alçıpan ustası istanbul', 'asma tavan fiyatları', 'gizli led tavan', 'alçıpan bölme duvar', 'kartonpiyer ustası', 'saten alçı ustası'],
+        summary: 'Modern salon ve koridor görünümünün en hızlı yolu gizli LED ışıklı alçıpan havuz tavan ve pürüzsüz saten alçı uygulamasıdır. Elektrik spot kablolaması dahil tüm süreci tek ekipte bitiriyoruz.',
+        sections: [
+            {
+                heading: 'Alçıpan ve Tavan Çözümlerimiz',
+                body: 'Elektrik ve boya ekibimizle uyumlu çalıştığımız için tavan bitince kablo veya boya beklemezsiniz:',
+                bullets: [
+                    'Gizli LED havuz tavan ve spot aydınlatma kasaları',
+                    'Ses ve ısı yalıtımlı (taşyünü dolgulu) alçıpan bölme duvar',
+                    'Modern alçıpan TV ünitesi ve dekoratif duvar nişleri',
+                    'Kartonpiyer, stropiyer, perde gizleme bandı ve saten alçı',
+                ],
+            },
+        ],
+        faqs: [
+            { q: 'Salon gizli LED tavan kaç günde biter?', a: 'Alçıpan montajı, elektrik LED/spot bağlantısı, derz dolgu ve boya dahil ortalama 2-4 iş gününde tamamlanır.' },
+        ],
+        relatedServiceIds: ['alci-siva', 'elektrik-tesisati', 'boya-badana'],
+    },
+    {
+        slug: 'istanbul-cati-tamiri-su-yalitimi-membran',
+        category: 'Acil Usta',
+        h1: 'İstanbul Çatı Tamiri, Çatı Akıtma Onarımı ve Teras Su Yalıtımı',
+        metaTitle: 'İstanbul Çatı Tamiri & Teras Su Yalıtımı | Kiremit, Membran – OZC',
+        metaDescription: 'Çatı akıtması, kırık kiremit aktarma, dere/oluk tamiri, baca dibi izolasyonu ve teras membran su yalıtımı. İstanbul Avrupa Yakası keşif: 0537 218 4638.',
+        keywords: ['çatı tamiri istanbul', 'çatı akıtma tamiri', 'teras su yalıtımı', 'kiremit aktarma', 'çatı membran kaplama', 'oluk tamiri'],
+        summary: 'Yağmur ve kar yağışında tavan akıtması, apartman en üst katları ve müstakil evlerde hızla rutubet ve sıva dökülmesine yol açar. Çatı yüzeyi, baca dibi, oluk ve teras yalıtımında kalıcı çözüm sunuyoruz.',
+        sections: [
+            {
+                heading: 'Çatı ve Yalıtım Hizmetlerimiz',
+                body: 'Geçici yama yerine suyun kaynağını tespit edip kalıcı onarım yapıyoruz:',
+                bullets: [
+                    'Kiremit aktarma, kırık kiremit ve mahya yenileme',
+                    'Arduvazlı membran ve sürme su yalıtımı uygulaması',
+                    'Baca dibi, çatı penceresi ve parapet kenarı izolasyonu',
+                    'Yağmur oluğu (dere) temizliği, tamiri ve yenileme',
+                ],
+            },
+        ],
+        faqs: [
+            { q: 'Terasım alt kata su akıtıyor, seramiği kırmadan yalıtım olur mu?', a: 'Zeminin durumuna göre şeffaf poliüretan kaplama veya seramik yenilemeli çift kat membran çözümü uygulanır; keşifte en uzun ömürlü yöntemi öneririz.' },
+        ],
+        relatedServiceIds: ['cati-tamirat', 'su-tesisati', 'boya-badana'],
+    }
 ];
 
 export const getGuideBySlug = (slug: string) => seoGuides.find((g) => g.slug === slug);

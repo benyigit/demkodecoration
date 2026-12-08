@@ -3,18 +3,19 @@ import Link from 'next/link';
 import JsonLd from '@/components/JsonLd';
 import { PageHero, CtaBox, styles } from '@/components/seo/parts';
 import { serviceContent } from '@/lib/seo-content';
+import { districts } from '@/lib/districts';
 import { breadcrumbSchema } from '@/lib/schema';
-import { NEIGHBORHOODS, NEARBY_DISTRICTS } from '@/lib/site';
+import { NEIGHBORHOODS } from '@/lib/site';
 
 const PATH = '/hizmet-bolgeleri';
-const TITLE = 'Gaziosmanpaşa Hizmet Bölgeleri | Mahalle Mahalle Tadilat – OZCA Dekorasyon';
-const DESC = 'OZCA Dekorasyon Gaziosmanpaşa\'nın tüm mahallelerine ve çevre ilçelere tadilat, tesisat, boya ve dekorasyon hizmeti verir. Karadeniz, Karayolları, Küçükköy, Yenidoğan ve daha fazlası.';
+const TITLE = 'İstanbul Tadilat & Tesisat Hizmet Bölgeleri (20 İlçe) | OZC (OZCA) Dekorasyon';
+const DESC = 'Gaziosmanpaşa merkezli OZC (OZCA) Dekorasyon: Bayrampaşa, Eyüpsultan, Sultangazi, Sarıyer, Şişli, Fatih, Beşiktaş, Taksim, Bakırköy, Başakşehir, Beylikdüzü, Esenler, Esenyurt, Silivri ve tüm Avrupa Yakası tadilat ve tesisat.';
 
 export const metadata: Metadata = {
     title: TITLE,
     description: DESC,
     alternates: { canonical: PATH },
-    openGraph: { title: TITLE, description: DESC, url: PATH, type: 'website', locale: 'tr_TR', siteName: 'OZCA Dekorasyon' },
+    openGraph: { title: TITLE, description: DESC, url: PATH, type: 'website', locale: 'tr_TR', siteName: 'OZC Dekorasyon' },
 };
 
 export default function AreasPage() {
@@ -23,23 +24,29 @@ export default function AreasPage() {
             <JsonLd data={breadcrumbSchema([{ name: 'Ana Sayfa', path: '/' }, { name: 'Hizmet Bölgeleri', path: PATH }])} />
             <PageHero
                 crumbs={[{ name: 'Ana Sayfa', href: '/' }, { name: 'Hizmet Bölgeleri' }]}
-                h1="Gaziosmanpaşa Tadilat ve Dekorasyon Hizmet Bölgeleri"
-                lead="Merkezimiz Gaziosmanpaşa. Mahalle farkı gözetmeksizin ücretsiz keşfe geliyor, işi yerinde ölçüp net fiyat veriyoruz."
+                h1="İstanbul Tadilat, Tesisat ve Dekorasyon Hizmet Bölgeleri"
+                lead="Gaziosmanpaşa Baharlı Yol Sk. merkezli ekibimizle İstanbul Avrupa Yakası'nın 20 ilçesinde boya badana, su ve elektrik tesisatı, banyo-mutfak yenileme, parke, marangoz ve komple ev tadilatı yapıyoruz."
             />
             <div className={styles.body}>
                 <div className={styles.wrap}>
-                    <h2 className={styles.h2}>Gaziosmanpaşa Mahalleleri</h2>
+                    <h2 className={styles.h2}>İstanbul Avrupa Yakası Hizmet Verdiğimiz İlçeler (20 İlçe)</h2>
                     <p className={styles.p}>
-                        Aşağıdaki mahallelerin hepsinde boya badana, tesisat, elektrik, parke, mutfak dolabı, banyo yenileme ve komple ev tadilatı hizmeti veriyoruz:
+                        İlçenize özel tadilat, tesisat, boya ve keşif bilgileri için bölge sayfasını seçin:
                     </p>
-                    <div className={styles.chips}>
-                        {NEIGHBORHOODS.map((n) => <span key={n.slug} className={styles.chip}>{n.name} Mahallesi</span>)}
+                    <div className={styles.cards}>
+                        {districts.map((d) => (
+                            <Link key={d.slug} href={`/bolgeler/${d.slug}`} className={styles.card}>
+                                <strong>{d.name} Tadilat &amp; Tesisat</strong>
+                                <span>{d.neighborhoods.slice(0, 5).join(', ')} ve tüm mahalleler.</span>
+                            </Link>
+                        ))}
                     </div>
 
-                    <h2 className={styles.h2}>Çevre İlçeler</h2>
-                    <p className={styles.p}>Randevuya göre şu ilçelerde de çalışıyoruz:</p>
+                    <h2 className={styles.h2}>Gaziosmanpaşa Mahalleleri (Merkez Bölgemiz)</h2>
                     <div className={styles.chips}>
-                        {NEARBY_DISTRICTS.map((d) => <span key={d} className={styles.chip}>{d}</span>)}
+                        {NEIGHBORHOODS.map((n) => (
+                            <span key={n.slug} className={styles.chip}>{n.name} Mahallesi</span>
+                        ))}
                     </div>
 
                     <h2 className={styles.h2}>Tüm Hizmetlerimiz</h2>

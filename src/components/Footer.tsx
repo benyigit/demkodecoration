@@ -3,6 +3,7 @@ import Image from 'next/image';
 import { categories } from '@/lib/data';
 import { getServiceById } from '@/lib/seo-content';
 import { seoGuides } from '@/lib/seo-guides';
+import { districts } from '@/lib/districts';
 import { SITE } from '@/lib/site';
 import styles from './Footer.module.css';
 
@@ -69,7 +70,18 @@ export default function Footer() {
                     </div>
                 </div>
 
-                {/* SEO & GEO rehber iç bağlantıları: menüyü kalabalıklaştırmadan tüm uzun kuyruk sayfaları bağlar */}
+                <div className={styles.guidesBar}>
+                    <div className={styles.colTitle}>İstanbul Tadilat &amp; Tesisat Bölgeleri</div>
+                    <div className={styles.guidesList}>
+                        {districts.map((d) => (
+                            <Link key={d.slug} href={`/bolgeler/${d.slug}`} className={styles.guideLink}>
+                                {d.name} Tadilat
+                            </Link>
+                        ))}
+                    </div>
+                </div>
+
+                {/* SEO & GEO rehber iç bağlantıları */}
                 <div className={styles.guidesBar}>
                     <div className={styles.colTitle}>Gaziosmanpaşa Tadilat, Nalbur ve Bölge Rehberleri</div>
                     <div className={styles.guidesList}>

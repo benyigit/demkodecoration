@@ -1,6 +1,7 @@
 import { SITE, WHATSAPP_URL, NEIGHBORHOODS, NEARBY_DISTRICTS } from './site';
 import { categories } from './data';
 import { serviceContent } from './seo-content';
+import { districts } from './districts';
 
 const BUSINESS_ID = `${SITE.url}/#business`;
 
@@ -13,6 +14,7 @@ export function businessSchema() {
         '@id': BUSINESS_ID,
         name: SITE.name,
         legalName: SITE.legalName,
+        founder: { '@type': 'Person', name: SITE.founder, jobTitle: 'Tadilat, Tesisat ve Dekorasyon Ustası' },
         alternateName: SITE.alternateNames,
         description:
             'OZC (OZCA) Dekorasyon, İstanbul Gaziosmanpaşa merkezli tadilat, tesisat, boya badana, alçı, parke, mutfak dolabı, kapı, elektrik, komple ev yenileme ve nalbur/yapı malzemeleri uzmanıdır. Yeni evlenenlere uygun anahtar teslim paketler sunar.',
@@ -35,7 +37,7 @@ export function businessSchema() {
         areaServed: [
             { '@type': 'AdministrativeArea', name: `${SITE.district}, ${SITE.city}` },
             ...NEIGHBORHOODS.map((n) => ({ '@type': 'Place', name: `${n.name} Mahallesi, ${SITE.district}` })),
-            ...NEARBY_DISTRICTS.map((d) => ({ '@type': 'AdministrativeArea', name: `${d}, ${SITE.city}` })),
+            ...districts.map((d) => ({ '@type': 'AdministrativeArea', name: `${d.name}, ${SITE.city}` })),
         ],
         openingHoursSpecification: {
             '@type': 'OpeningHoursSpecification',

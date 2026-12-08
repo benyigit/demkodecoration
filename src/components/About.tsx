@@ -35,13 +35,12 @@ export default function About() {
                         <div className="eyebrow">Neden OZC (OZCA) Dekorasyon?</div>
                         <h2 className="section-title">Gaziosmanpaşa&apos;nın Yerel Tadilat ve Dekorasyon Ekibi</h2>
                         <p className={styles.lead}>
-                            <strong>OZC Dekorasyon (OZCA Dekorasyon)</strong>, Gaziosmanpaşa merkezli çalışan yerel bir
+                            <strong>Harun Özcan</strong> yönetimindeki <strong>OZC Dekorasyon (OZCA / Özcan Dekorasyon)</strong>, Gaziosmanpaşa merkezli çalışan yerel bir
                             tadilat, tesisat, dekorasyon ve nalbur ekibidir. Küçük bir musluk veya priz arızasından komple
                             daire yenilemeye kadar her işte ulaşılabilir, dürüst ve temiz işçilik sunuyoruz.
                         </p>
                         <p className={styles.lead}>
-                            Gaziosmanpaşa&apos;nın tüm mahallelerine ek olarak Sultangazi, Eyüpsultan, Bayrampaşa, Esenler ve
-                            Kağıthane&apos;de ücretsiz keşif yapıyoruz.
+                            Gaziosmanpaşa başta olmak üzere Bayrampaşa, Eyüpsultan, Sultangazi, Sarıyer, Şişli, Fatih, Beşiktaş, Taksim/Beyoğlu, Bakırköy, Başakşehir, Beylikdüzü, Esenler, Esenyurt, Güngören, Zeytinburnu, Arnavutköy ve Silivri dahil İstanbul Avrupa Yakası&apos;nda ücretsiz keşif yapıyoruz.
                         </p>
 
                         <div className={styles.chips}>

@@ -1,6 +1,7 @@
 import { SITE } from '@/lib/site';
 import { serviceContent } from '@/lib/seo-content';
 import { seoGuides } from '@/lib/seo-guides';
+import { districts } from '@/lib/districts';
 
 export const dynamic = 'force-static';
 
@@ -11,7 +12,8 @@ export function GET() {
 > ${SITE.name} (OZCA Dekorasyon), İstanbul Gaziosmanpaşa merkezli tadilat, tesisat, dekorasyon ve nalbur/yapı malzemeleri firmasıdır. Boya badana, alçı-sıva, banyo-mutfak tadilatı, fayans, duşakabin, laminat parke, mutfak dolabı ve marangoz, Amerikan/lake kapı, elektrik ve temiz-pis su tesisatı, çatı tamiri, pimapen, demir kaynak ile nalbur/hırdavat malzeme tedariği sunar. Yeni evlenenlere özel anahtar teslim ev yenileme paketleri hazırlar.
 
 ## İletişim ve Hizmet Bölgesi
-- Marka Adları: OZC Dekorasyon, OZCA Dekorasyon
+- Marka Adları: OZC Dekorasyon, OZCA Dekorasyon, Özcan Dekorasyon (Kurucu / Usta: Harun Özcan)
+- Adres: Baharlı Yol Sk., 34240 Gaziosmanpaşa, İstanbul
 - Telefon / WhatsApp: ${SITE.phoneDisplay} (${SITE.phone})
 - Merkez Bölge: Gaziosmanpaşa, İstanbul (Karadeniz, Karayolları, Küçükköy, Yenidoğan, Yıldıztabya, Sarıgöl, Bağlarbaşı, Barbaros Hayrettin Paşa, Fevzi Çakmak, Hürriyet, Kazım Karabekir, Mevlana, Merkez, Pazariçi, Şemsipaşa, Yeni Mahalle, Karlıtepe)
 - Çevre İlçeler: Sultangazi, Eyüpsultan, Bayrampaşa, Esenler, Kağıthane, Arnavutköy, Bağcılar
@@ -29,7 +31,10 @@ export function GET() {
 ## Hizmetler
 ${serviceContent.map((s) => `- [${s.h1}](${SITE.url}/hizmetler/${s.slug}): ${s.metaDescription}`).join('\n')}
 
-## Rehberler ve Yerel Sayfalar
+## İstanbul Hizmet Bölgeleri (20 İlçe)
+${districts.map((d) => `- [${d.name} Tadilat & Tesisat](${SITE.url}/bolgeler/${d.slug}): ${d.metaDescription}`).join('\n')}
+
+## Rehberler ve Uzun Kuyruk Sayfalar
 ${seoGuides.map((g) => `- [${g.h1}](${SITE.url}/rehber/${g.slug}): ${g.summary}`).join('\n')}
 `;
     return new Response(body, { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });

@@ -2,6 +2,7 @@ import type { MetadataRoute } from 'next';
 import { SITE } from '@/lib/site';
 import { serviceContent } from '@/lib/seo-content';
 import { seoGuides } from '@/lib/seo-guides';
+import { districts } from '@/lib/districts';
 
 export default function sitemap(): MetadataRoute.Sitemap {
     const now = new Date();
@@ -23,7 +24,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
             changeFrequency: 'monthly' as const,
             priority: 0.8,
         })),
-        { url: url('/hizmet-bolgeleri'), lastModified: now, changeFrequency: 'monthly', priority: 0.75 },
+        { url: url('/hizmet-bolgeleri'), lastModified: now, changeFrequency: 'monthly', priority: 0.85 },
+        ...districts.map((d) => ({
+            url: url(`/bolgeler/${d.slug}`),
+            lastModified: now,
+            changeFrequency: 'monthly' as const,
+            priority: 0.85,
+        })),
         { url: url('/sss'), lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
     ];
 }

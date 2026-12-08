@@ -1,7 +1,8 @@
 // Tek noktadan site bilgileri. Domain değişirse sadece NEXT_PUBLIC_SITE_URL ortam değişkenini güncelleyin.
 export const SITE = {
     name: 'OZC Dekorasyon',
-    alternateNames: ['OZCA Dekorasyon', 'OZCA DEKORASYON', 'OZC DEKORASYON', 'OZC Nalbur & Tadilat', 'Ozca Dekorasyon Gaziosmanpaşa'],
+    founder: 'Harun Özcan',
+    alternateNames: ['OZCA Dekorasyon', 'OZCA DEKORASYON', 'OZC DEKORASYON', 'Özcan Dekorasyon', 'Harun Özcan Dekorasyon', 'OZC Nalbur & Tadilat', 'Ozca Dekorasyon Gaziosmanpaşa'],
     legalName: 'OZC DEKORASYON',
     url: (process.env.NEXT_PUBLIC_SITE_URL || 'https://www.ozcadekorasyon.com').replace(/\/$/, ''),
     phone: '+905372184638',
