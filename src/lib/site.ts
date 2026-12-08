@@ -3,7 +3,7 @@ export const SITE = {
     name: 'OZC Dekorasyon',
     alternateNames: ['OZCA Dekorasyon', 'OZCA DEKORASYON', 'OZC DEKORASYON', 'OZC Nalbur & Tadilat', 'Ozca Dekorasyon Gaziosmanpaşa'],
     legalName: 'OZC DEKORASYON',
-    url: (process.env.NEXT_PUBLIC_SITE_URL || 'https://ozcadekorasyon.com').replace(/\/$/, ''),
+    url: (process.env.NEXT_PUBLIC_SITE_URL || 'https://www.ozcadekorasyon.com').replace(/\/$/, ''),
     phone: '+905372184638',
     phoneDisplay: '0537 218 4638',
     email: 'info@ozcadekorasyon.com',
