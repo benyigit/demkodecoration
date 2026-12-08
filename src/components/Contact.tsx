@@ -52,14 +52,14 @@ export default function Contact() {
                                 <span className={styles.infoIcon}><MapPin size={18} /></span>
                                 <div>
                                     <div className={styles.infoLabel}>Hizmet Bölgesi</div>
-                                    <div className={styles.infoValue}>Gaziosmanpaşa, İstanbul ve Çevre İlçeler</div>
+                                    <div className={styles.infoValue}>Baharlı Yol Sk., 34240 Gaziosmanpaşa / İstanbul</div>
                                 </div>
                             </div>
                             <div className={styles.infoCard}>
                                 <span className={styles.infoIcon}><Clock size={18} /></span>
                                 <div>
                                     <div className={styles.infoLabel}>Çalışma Saatleri</div>
-                                    <div className={styles.infoValue}>Pazartesi – Cumartesi · 08:00 – 20:00</div>
+                                    <div className={styles.infoValue}>7/24 Ulaşılabilir · Acil Servis & Ücretsiz Keşif</div>
                                 </div>
                             </div>
                         </div>

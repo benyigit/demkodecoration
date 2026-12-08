@@ -9,10 +9,11 @@ export const SITE = {
     email: 'info@demkodekorasyon.com',
     district: 'Gaziosmanpaşa',
     city: 'İstanbul',
-    postalCode: '34245',
+    streetAddress: 'Baharlı Yol Sk.',
+    postalCode: '34240',
     geo: { lat: 41.0645, lng: 28.9122 },
     // Google İşletme Profili, Instagram vb. gerçek profil linklerini ekleyin (schema sameAs).
-    sameAs: [] as string[],
+    sameAs: ['https://www.tiktok.com/@ozcdekorasyon'],
     tagline: 'Gaziosmanpaşa Tadilat, Tesisat, Boya Badana, Dekorasyon ve Nalbur',
 };
 

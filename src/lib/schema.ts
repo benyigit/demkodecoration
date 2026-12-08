@@ -25,6 +25,7 @@ export function businessSchema() {
         currenciesAccepted: 'TRY',
         address: {
             '@type': 'PostalAddress',
+            streetAddress: SITE.streetAddress,
             addressLocality: SITE.district,
             addressRegion: SITE.city,
             postalCode: SITE.postalCode,
@@ -38,9 +39,9 @@ export function businessSchema() {
         ],
         openingHoursSpecification: {
             '@type': 'OpeningHoursSpecification',
-            dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
-            opens: '08:00',
-            closes: '20:00',
+            dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+            opens: '00:00',
+            closes: '23:59',
         },
         contactPoint: {
             '@type': 'ContactPoint',

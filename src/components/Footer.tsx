@@ -27,7 +27,7 @@ export default function Footer() {
                         </p>
                         <div className={styles.contactBlock}>
                             <a href={`tel:${SITE.phone}`} className={styles.contactLink}>Tel: {SITE.phoneDisplay}</a>
-                            <span style={{ fontSize: 13.5, color: '#a6a096' }}>Gaziosmanpaşa, İstanbul</span>
+                            <span style={{ fontSize: 13.5, color: '#a6a096' }}>Baharlı Yol Sk., 34240 Gaziosmanpaşa / İstanbul</span>
                         </div>
                     </div>
 
