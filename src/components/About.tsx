@@ -35,7 +35,7 @@ export default function About() {
                         <div className="eyebrow">Neden OZC (OZCA) Dekorasyon?</div>
                         <h2 className="section-title">Gaziosmanpaşa&apos;nın Yerel Tadilat ve Dekorasyon Ekibi</h2>
                         <p className={styles.lead}>
-                            <strong>Harun Özcan</strong> yönetimindeki <strong>OZC Dekorasyon (OZCA / Özcan Dekorasyon)</strong>, Gaziosmanpaşa merkezli çalışan yerel bir
+                            <strong>OZC Dekorasyon (OZCA Dekorasyon)</strong>, Gaziosmanpaşa merkezli çalışan yerel bir
                             tadilat, tesisat, dekorasyon ve nalbur ekibidir. Küçük bir musluk veya priz arızasından komple
                             daire yenilemeye kadar her işte ulaşılabilir, dürüst ve temiz işçilik sunuyoruz.
                         </p>

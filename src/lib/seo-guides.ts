@@ -387,17 +387,17 @@ export const seoGuides: SeoGuide[] = [
     {
         slug: 'istanbul-anahtar-teslim-ev-yenileme-ozcan-dekorasyon',
         category: 'Fiyat & Planlama',
-        h1: 'Harun Özcan – OZC (OZCA / Özcan) Dekorasyon ile İstanbul Komple Ev Yenileme',
-        metaTitle: 'Harun Özcan | OZC / OZCA (Özcan) Dekorasyon – İstanbul Tadilat & Dekorasyon',
-        metaDescription: 'Harun Özcan yönetimindeki OZC / OZCA (Özcan) Dekorasyon ile Gaziosmanpaşa ve İstanbul Avrupa Yakası\'nda anahtar teslim ev tadilatı, boya, tesisat, parke ve marangoz.',
-        keywords: ['harun özcan', 'özcan dekorasyon', 'ozca dekorasyon', 'ozc dekorasyon', 'dekorasyon istanbul', 'istanbul ev yenileme ustası', 'anahtar teslim tadilat'],
-        summary: 'Harun Özcan liderliğindeki OZC / OZCA (Özcan) Dekorasyon, Gaziosmanpaşa merkezli olarak İstanbul Avrupa Yakası\'nın 20 ilçesinde boya badana, su ve elektrik tesisatı, banyo-mutfak yenileme, laminat parke, kapı, marangoz ve nalbur malzeme tedariğini tek elden sunar.',
+        h1: 'OZC (OZCA) Dekorasyon ile İstanbul Anahtar Teslim Komple Ev Yenileme',
+        metaTitle: 'OZC / OZCA Dekorasyon – İstanbul Anahtar Teslim Ev Yenileme & Tadilat',
+        metaDescription: 'OZC / OZCA Dekorasyon ile Gaziosmanpaşa ve İstanbul Avrupa Yakası\'nda anahtar teslim ev tadilatı, boya, tesisat, parke ve marangoz.',
+        keywords: ['özcan dekorasyon', 'ozca dekorasyon', 'ozc dekorasyon', 'dekorasyon istanbul', 'istanbul ev yenileme ustası', 'anahtar teslim tadilat'],
+        summary: 'OZC / OZCA Dekorasyon, Gaziosmanpaşa merkezli olarak İstanbul Avrupa Yakası\'nın 20 ilçesinde boya badana, su ve elektrik tesisatı, banyo-mutfak yenileme, laminat parke, kapı, marangoz ve nalbur malzeme tedariğini tek elden sunar.',
         sections: [
             {
                 heading: 'Neden Tek Elden Anahtar Teslim Dekorasyon?',
                 body: 'Evinizi yenilerken usta takibiyle stres yaşamamanız için tüm aşamaları baştan planlıyoruz:',
                 bullets: [
-                    'Doğrudan Harun Özcan ve ekibiyle birebir iletişim, şeffaf süreç',
+                    'Doğrudan işi yapacak usta ekibiyle birebir iletişim, şeffaf süreç',
                     'Yeni evlenenlere ve taşınacak ailelere bütçeye özel paket planlama',
                     'Malzeme dahil veya sadece işçilik esnek seçenekler',
                     'Söz verilen günde temiz, oturmaya hazır anahtar teslim',
@@ -405,7 +405,7 @@ export const seoGuides: SeoGuide[] = [
             },
         ],
         faqs: [
-            { q: 'OZC Dekorasyon, OZCA Dekorasyon ve Özcan Dekorasyon aynı firma mı?', a: 'Evet. Gaziosmanpaşa Baharlı Yol Sk. merkezli olarak 0537 218 4638 numarasından doğrudan Harun Özcan ve ekibine ulaşırsınız.' },
+            { q: 'OZC Dekorasyon, OZCA Dekorasyon ve Özcan Dekorasyon aynı firma mı?', a: 'Evet. Gaziosmanpaşa Baharlı Yol Sk. merkezli olarak 0537 218 4638 numarasından doğrudan ekibimize ulaşırsınız.' },
         ],
         relatedServiceIds: ['boya-badana', 'banyo-mutfak', 'mutfak-dolabi', 'laminant-parke'],
     },

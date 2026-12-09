@@ -14,7 +14,6 @@ export function businessSchema() {
         '@id': BUSINESS_ID,
         name: SITE.name,
         legalName: SITE.legalName,
-        founder: { '@type': 'Person', name: SITE.founder, jobTitle: 'Tadilat, Tesisat ve Dekorasyon Ustası' },
         alternateName: SITE.alternateNames,
         description:
             'OZC (OZCA) Dekorasyon, İstanbul Gaziosmanpaşa merkezli tadilat, tesisat, boya badana, alçı, parke, mutfak dolabı, kapı, elektrik, komple ev yenileme ve nalbur/yapı malzemeleri uzmanıdır. Yeni evlenenlere uygun anahtar teslim paketler sunar.',

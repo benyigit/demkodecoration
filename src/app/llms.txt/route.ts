@@ -12,7 +12,7 @@ export function GET() {
 > ${SITE.name} (OZCA Dekorasyon), İstanbul Gaziosmanpaşa merkezli tadilat, tesisat, dekorasyon ve nalbur/yapı malzemeleri firmasıdır. Boya badana, alçı-sıva, banyo-mutfak tadilatı, fayans, duşakabin, laminat parke, mutfak dolabı ve marangoz, Amerikan/lake kapı, elektrik ve temiz-pis su tesisatı, çatı tamiri, pimapen, demir kaynak ile nalbur/hırdavat malzeme tedariği sunar. Yeni evlenenlere özel anahtar teslim ev yenileme paketleri hazırlar.
 
 ## İletişim ve Hizmet Bölgesi
-- Marka Adları: OZC Dekorasyon, OZCA Dekorasyon, Özcan Dekorasyon (Kurucu / Usta: Harun Özcan)
+- Marka Adları: OZC Dekorasyon, OZCA Dekorasyon, Özcan Dekorasyon
 - Adres: Baharlı Yol Sk., 34240 Gaziosmanpaşa, İstanbul
 - Telefon / WhatsApp: ${SITE.phoneDisplay} (${SITE.phone})
 - Merkez Bölge: Gaziosmanpaşa, İstanbul (Karadeniz, Karayolları, Küçükköy, Yenidoğan, Yıldıztabya, Sarıgöl, Bağlarbaşı, Barbaros Hayrettin Paşa, Fevzi Çakmak, Hürriyet, Kazım Karabekir, Mevlana, Merkez, Pazariçi, Şemsipaşa, Yeni Mahalle, Karlıtepe)
