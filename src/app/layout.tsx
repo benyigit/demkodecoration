@@ -8,7 +8,7 @@ import WhatsAppFloat from "@/components/WhatsAppFloat";
 import MobileStickyBar from "@/components/MobileStickyBar";
 import JsonLd from "@/components/JsonLd";
 import { SITE } from "@/lib/site";
-import { businessSchema, websiteSchema } from "@/lib/schema";
+import { businessSchema, websiteSchema, siteNavigationSchema } from "@/lib/schema";
 
 const inter = Inter({ subsets: ["latin", "latin-ext"], display: "swap", variable: "--font-inter" });
 const heading = Plus_Jakarta_Sans({ subsets: ["latin", "latin-ext"], display: "swap", variable: "--font-heading" });
@@ -22,6 +22,15 @@ export const metadata: Metadata = {
   title: { default: TITLE, template: "%s" },
   description: DESCRIPTION,
   applicationName: SITE.name,
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "48x48" },
+      { url: "/favicon-48x48.png", sizes: "48x48", type: "image/png" },
+      { url: "/favicon-192x192.png", sizes: "192x192", type: "image/png" },
+    ],
+    shortcut: "/favicon.ico",
+    apple: "/apple-icon.png",
+  },
   keywords: [
     "ozc dekorasyon", "ozca dekorasyon", "OZCA DEKORASYON", "dekorasyon gaziosmanpaşa",
     "gaziosmanpaşa tadilat", "gaziosmanpaşa nalbur", "gaziosmanpaşa hırdavat", "yapı malzemeleri gaziosmanpaşa",
@@ -83,7 +92,7 @@ gtag('js', new Date());`}
         </Script>
       </head>
       <body>
-        <JsonLd data={[businessSchema(), websiteSchema()]} />
+        <JsonLd data={[businessSchema(), websiteSchema(), siteNavigationSchema()]} />
         <Navbar />
         <main>{children}</main>
         <Footer />

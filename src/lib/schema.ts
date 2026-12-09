@@ -152,4 +152,26 @@ export function articleSchema(headline: string, description: string, path: strin
     };
 }
 
+
+export function siteNavigationSchema() {
+    const items = [
+        { name: 'Gaziosmanpaşa Boya Badana', url: abs('/hizmetler/gaziosmanpasa-boya-badana') },
+        { name: 'Su Tesisatı & Kaçak Tamiri', url: abs('/hizmetler/gaziosmanpasa-su-tesisati-tesisatci') },
+        { name: 'Banyo & Mutfak Tadilatı', url: abs('/hizmetler/gaziosmanpasa-banyo-mutfak-tadilati') },
+        { name: 'Nalbur & Yapı Malzemeleri', url: abs('/gaziosmanpasa-nalbur') },
+        { name: 'Yeni Evlenenlere Ev Tadilatı', url: abs('/yeni-evlenenlere-ev-tadilati') },
+        { name: 'İstanbul Hizmet Bölgeleri', url: abs('/hizmet-bolgeleri') },
+    ];
+    return {
+        '@context': 'https://schema.org',
+        '@type': 'ItemList',
+        itemListElement: items.map((item, i) => ({
+            '@type': 'SiteNavigationElement',
+            position: i + 1,
+            name: item.name,
+            url: item.url,
+        })),
+    };
+}
+
 export { WHATSAPP_URL };
